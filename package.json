@@ -1,0 +1,23 @@
+{
+    "name": "thisaislan.scriptinsights",
+    "version": "1.0.0",
+    "unity": "2021.3",
+    "displayName": "ScriptInsights",
+    "description": "A custom MonoScript inspector that reveals detailed type information, assembly metadata, field values, method signatures, and full script preview. Includes script management actions such as rename, delete, find references, and ScriptableObject asset creation.",
+    "documentationUrl": "https://github.com/thisaislan/scriptinsights",
+    "changelogUrl": "https://github.com/thisaislan/scriptinsights/blob/main/CHANGELOG.md",
+    "licensesUrl": "https://github.com/thisaislan/scriptinsights/blob/main/LICENSE.md",
+    "keywords": [
+        "MonoScript",
+        "Inspector",
+        "Editor Tools",
+        "Utilities"
+    ],
+    "category": "Editor",
+    "dependencies": {
+    },
+    "author": {
+        "name": "thisaislan",
+        "url": "https://github.com/thisaislan"
+    }
+}

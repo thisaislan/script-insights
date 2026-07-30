@@ -1,0 +1,9 @@
+# Changelog
+
+#### v1.0.0:
+- **Script Actions** — rename, delete, find references (scene/project), and create ScriptableObject assets
+- **General Details** — class name, namespace, base type, abstract/interface flags, execution order
+- **Assembly Details** — assembly name, version, location, quick-select in Project view
+- **Properties & Fields** — browse all fields with accessibility modifiers, type names, and static values
+- **Methods** — browse all methods with signatures, parameters, and modifiers
+- **Full Script Preview** — read-only view of the entire source file inside the Inspector
