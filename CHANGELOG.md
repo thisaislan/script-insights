@@ -1,5 +1,8 @@
 # Changelog
 
+#### v1.0.1:
+- Replace assembly.Location with assembly.GetLoadedAssemblyPath() to avoid Unity alert
+
 #### v1.0.0:
 - **Script Actions** — rename, delete, find references (scene/project), and create ScriptableObject assets
 - **General Details** — class name, namespace, base type, abstract/interface flags, execution order

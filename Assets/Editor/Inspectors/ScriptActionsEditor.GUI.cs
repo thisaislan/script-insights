@@ -129,7 +129,7 @@ namespace Thisaislan.ScriptInsights.Editor.Inspectors
                 Assembly assembly = scriptType.Assembly;
                 AssemblyName assemblyName = assembly.GetName();
                 string asmdefPath = AssemblyInfoHelper.FindAsmdefForAssembly(assembly);
-                string displayLocation = asmdefPath ?? AssemblyInfoHelper.ToAssetsRelativePath(assembly.Location);
+                string displayLocation = asmdefPath ?? AssemblyInfoHelper.ToAssetsRelativePath(assembly.GetLoadedAssemblyPath());
 
                 EditorGUI.BeginDisabledGroup(true);
                 DrawDetailRow(AssemblyNameLabel, $"{assemblyName.Name}.{AssemblyInfoHelper.AssemblyExtension}");

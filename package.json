@@ -1,6 +1,6 @@
 {
     "name": "thisaislan.scriptinsights",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "unity": "2021.3",
     "displayName": "ScriptInsights",
     "description": "A custom MonoScript inspector that reveals detailed type information, assembly metadata, field values, method signatures, and full script preview. Includes script management actions such as rename, delete, find references, and ScriptableObject asset creation.",
