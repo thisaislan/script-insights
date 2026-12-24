@@ -21,12 +21,10 @@ namespace Thisaislan.ScriptInsights.Editor.Operations
         private const string RefSearchPrefix = "ref:";
 
         private MonoScript monoScript;
-        private Type scriptType;
 
-        internal ScriptAssetOperations(MonoScript monoScript, Type scriptType)
+        internal ScriptAssetOperations(MonoScript monoScript)
         {
             this.monoScript = monoScript;
-            this.scriptType = scriptType;
         }
 
         internal void FindReferencesInScene()
@@ -61,7 +59,7 @@ namespace Thisaislan.ScriptInsights.Editor.Operations
 
         internal void FindReferencesInProject()
         {
-            if (scriptType == null)
+            if (monoScript == null)
             {
                 return;
             }

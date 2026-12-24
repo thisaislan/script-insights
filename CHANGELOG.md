@@ -1,5 +1,10 @@
 # Changelog
 
+#### v1.1.0:
+ - Fixed C# syntax, formatting, and missing braces.
+ - Corrected attributes and namespace declaration.
+ - Organized fields, constants, and properties for readability.
+
 #### v1.0.1:
 - Replace assembly.Location with assembly.GetLoadedAssemblyPath() to avoid Unity alert
 
